@@ -48,7 +48,8 @@ module Kigo
   end
 
   GLOBALS = {
-    :$_ => '*rb-topic-variable*'
+    :$_ => '*rb-topic-variable*',
+    :$/ => '*rb-line-separator*',
   }.freeze
 
   # FIXME: Prism off-by-one error Prism.parse('1 2 3 4').value.statements.body.map(&:value) # => [2, 3, 3, 4]
